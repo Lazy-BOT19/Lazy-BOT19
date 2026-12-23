@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 316" width="1024" height="316" role="img" aria-label="Lazy-BOT19 GitHub Activity &amp; Streak">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#1C1C1E" />
+    </pattern>
+    <clipPath id="card-clip">
+      <rect width="1024" height="316" rx="24" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .meta {
+        font-size: 12px;
+        fill: #6E6E73;
+        letter-spacing: 2.2px;
+      }
+      .num {
+        font-size: 46px;
+        font-weight: 700;
+        fill: #FFFFFF;
+        letter-spacing: -1px;
+      }
+      .unit {
+        font-size: 13px;
+        font-weight: 500;
+        fill: #8E8E93;
+        letter-spacing: 1.8px;
+      }
+      .label {
+        font-size: 12px;
+        font-weight: 600;
+        fill: #A1A1A6;
+        letter-spacing: 2px;
+      }
+      .label-active {
+        font-size: 12px;
+        font-weight: 700;
+        fill: #FFFFFF;
+        letter-spacing: 2px;
+      }
+      .range {
+        font-size: 11px;
+        fill: #71717A;
+        letter-spacing: 1.2px;
+      }
+      .range-active {
+        font-size: 11px;
+        fill: #8E8E93;
+        letter-spacing: 1.2px;
+      }
+      .strip-label {
+        font-size: 11px;
+        fill: #6E6E73;
+        letter-spacing: 2px;
+      }
+      .strip-val {
+        font-size: 11px;
+        fill: #A1A1A6;
+        letter-spacing: 1.5px;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1024" height="316" rx="24" fill="#000000" />
+    <rect width="1024" height="316" fill="url(#dots)" />
+
+    <!-- Header bar -->
+    <text x="64" y="48" class="mono meta">03 / ACTIVITY</text>
+    <text x="938" y="48" text-anchor="end" class="mono meta">SYNCED · DEC 23, 2026</text>
+    <circle cx="955" cy="43.5" r="4.5" fill="#D71921" />
+
+    <!-- Top divider -->
+    <line x1="64" y1="74" x2="960" y2="74" stroke="#222224" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Vertical column dividers -->
+    <line x1="341" y1="98" x2="341" y2="210" stroke="#222224" stroke-width="1" stroke-dasharray="3 5" />
+    <line x1="683" y1="98" x2="683" y2="210" stroke="#222224" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Col 1: Total Contributions -->
+    <g transform="translate(170, 0)">
+      <text x="0" y="144" text-anchor="middle" class="mono num">251</text>
+      <text x="0" y="176" text-anchor="middle" class="mono label">TOTAL CONTRIBUTIONS</text>
+      <text x="0" y="199" text-anchor="middle" class="mono range">OCT 25, 2020 — PRESENT</text>
+    </g>
+
+    <!-- Col 2: Current Streak (Featured) -->
+    <g transform="translate(512, 0)">
+      <text x="0" y="144" text-anchor="middle" class="mono num">2<tspan class="unit" dx="8">DAYS</tspan></text>
+      <circle cx="-74" cy="172" r="3.5" fill="#D71921" />
+      <text x="6" y="176" text-anchor="middle" class="mono label-active">CURRENT STREAK</text>
+      <text x="0" y="199" text-anchor="middle" class="mono range-active">DEC 22 — DEC 23</text>
+    </g>
+
+    <!-- Col 3: Longest Streak -->
+    <g transform="translate(854, 0)">
+      <text x="0" y="144" text-anchor="middle" class="mono num">3<tspan class="unit" dx="8">DAYS</tspan></text>
+      <text x="0" y="176" text-anchor="middle" class="mono label">LONGEST STREAK</text>
+      <text x="0" y="199" text-anchor="middle" class="mono range">OCT 22 — OCT 24</text>
+    </g>
+
+    <!-- Bottom divider -->
+    <line x1="64" y1="234" x2="960" y2="234" stroke="#222224" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Last 30 days dot-matrix strip -->
+    <text x="64" y="270" class="mono strip-label">LAST 30 DAYS</text>
+    <g>
+      <rect x="200" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-24: 0 contributions</title></rect>
+      <rect x="219" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-25: 0 contributions</title></rect>
+      <rect x="238" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-26: 0 contributions</title></rect>
+      <rect x="257" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-27: 0 contributions</title></rect>
+      <rect x="276" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-28: 0 contributions</title></rect>
+      <rect x="295" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-29: 0 contributions</title></rect>
+      <rect x="314" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-11-30: 0 contributions</title></rect>
+      <rect x="333" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-01: 0 contributions</title></rect>
+      <rect x="352" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-02: 0 contributions</title></rect>
+      <rect x="371" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-03: 0 contributions</title></rect>
+      <rect x="390" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-04: 0 contributions</title></rect>
+      <rect x="409" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-05: 0 contributions</title></rect>
+      <rect x="428" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-06: 0 contributions</title></rect>
+      <rect x="447" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-07: 0 contributions</title></rect>
+      <rect x="466" y="259" width="14" height="14" rx="3" fill="#48484A" stroke="#48484A" stroke-width="1"><title>2026-12-08: 2 contributions</title></rect>
+      <rect x="485" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-09: 0 contributions</title></rect>
+      <rect x="504" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-10: 0 contributions</title></rect>
+      <rect x="523" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-11: 0 contributions</title></rect>
+      <rect x="542" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-12: 0 contributions</title></rect>
+      <rect x="561" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-13: 0 contributions</title></rect>
+      <rect x="580" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-14: 0 contributions</title></rect>
+      <rect x="599" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-15: 0 contributions</title></rect>
+      <rect x="618" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-16: 0 contributions</title></rect>
+      <rect x="637" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-17: 0 contributions</title></rect>
+      <rect x="656" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-18: 0 contributions</title></rect>
+      <rect x="675" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-19: 0 contributions</title></rect>
+      <rect x="694" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-20: 0 contributions</title></rect>
+      <rect x="713" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-21: 0 contributions</title></rect>
+      <rect x="732" y="259" width="14" height="14" rx="3" fill="#D71921" stroke="#D71921" stroke-width="1"><title>2026-12-22: 19 contributions</title></rect>
+      <rect x="751" y="259" width="14" height="14" rx="3" fill="#D71921" stroke="#D71921" stroke-width="1"><title>2026-12-23: 17 contributions</title></rect>
+    </g>
+    <text x="960" y="270" text-anchor="end" class="mono strip-val">38 IN 30D · 17 TODAY</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1023" height="315" rx="23.5" fill="none" stroke="#222224" stroke-width="1" />
+</svg>
