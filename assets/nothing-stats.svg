@@ -80,7 +80,7 @@
 
     <!-- Col 1: Total Contributions -->
     <g transform="translate(170, 0)">
-      <text x="0" y="144" text-anchor="middle" class="mono num">251</text>
+      <text x="0" y="144" text-anchor="middle" class="mono num">252</text>
       <text x="0" y="176" text-anchor="middle" class="mono label">TOTAL CONTRIBUTIONS</text>
       <text x="0" y="199" text-anchor="middle" class="mono range">OCT 25, 2020 — PRESENT</text>
     </g>
@@ -135,9 +135,9 @@
       <rect x="694" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-20: 0 contributions</title></rect>
       <rect x="713" y="259" width="14" height="14" rx="3" fill="#161618" stroke="#222224" stroke-width="1"><title>2026-12-21: 0 contributions</title></rect>
       <rect x="732" y="259" width="14" height="14" rx="3" fill="#D71921" stroke="#D71921" stroke-width="1"><title>2026-12-22: 19 contributions</title></rect>
-      <rect x="751" y="259" width="14" height="14" rx="3" fill="#D71921" stroke="#D71921" stroke-width="1"><title>2026-12-23: 17 contributions</title></rect>
+      <rect x="751" y="259" width="14" height="14" rx="3" fill="#D71921" stroke="#D71921" stroke-width="1"><title>2026-12-23: 18 contributions</title></rect>
     </g>
-    <text x="960" y="270" text-anchor="end" class="mono strip-val">38 IN 30D · 17 TODAY</text>
+    <text x="960" y="270" text-anchor="end" class="mono strip-val">39 IN 30D · 18 TODAY</text>
   </g>
 
   <!-- Crisp outer border -->
