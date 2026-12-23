@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -8,6 +9,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_PNG = resolve(__dirname, "../assets/nothing-profile.png");
 const STATS_JSON = resolve(__dirname, "../assets/.stats.json");
+const README_PATH = resolve(__dirname, "../README.md");
 
 const USERNAME = process.env.GITHUB_USER || "Lazy-BOT19";
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -682,6 +684,11 @@ async function main() {
     await unlink(tmpHtml).catch(() => {});
   }
 
+  const pngBytes = await readFile(OUT_PNG);
+  const versionHash = createHash("sha256").update(pngBytes).digest("hex").slice(0, 8);
+  const readme = `<p align="center">\n  <img src="./assets/nothing-profile.png?v=${versionHash}" alt="LAZY — Lazy-BOT19" width="100%" />\n</p>\n`;
+  await writeFile(README_PATH, readme, "utf8");
+
   await writeFile(STATS_JSON, `${snapshot}\n`, "utf8");
 
   console.log(
@@ -692,6 +699,7 @@ async function main() {
       totalContributions: stats.totalContributions,
       currentStreak: stats.current,
       longestStreak: stats.longest,
+      versionHash,
     })
   );
 }
