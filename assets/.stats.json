@@ -1,11 +1,11 @@
 {
   "renderVersion": 3,
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "totalContributions": 484,
   "current": {
-    "count": 1,
-    "start": "2026-12-30",
-    "end": "2026-12-30"
+    "count": 0,
+    "start": null,
+    "end": null
   },
   "longest": {
     "count": 7,
